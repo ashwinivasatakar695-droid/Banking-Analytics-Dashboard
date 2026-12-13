@@ -1,49 +1,150 @@
-# Banking-Analytics-Dashboard
-Interactive Banking Analytics Dashboard using Power BI, Power Query, and DAX.
-# Banking Analytics Dashboard | Power BI
+# 🏦 Banking Analytics Dashboard | Power BI
 
-## Project Overview
-This project focuses on analyzing banking data and building an interactive dashboard using Microsoft Power BI. It provides insights into customers, accounts, transactions, loans, payments, and branch performance.
+An interactive **Banking Analytics Dashboard** built using Microsoft Power BI to analyze customer data, account balances, transactions, loan portfolios, payments, and branch performance.
 
-## Tools & Technologies
-- Microsoft Power BI
-- Power Query
-- DAX
-- Data Modelling
+The project transforms raw banking data into meaningful business insights through data cleaning, data modeling, DAX calculations, and interactive visualizations.
+
+---
+
+## 📊 Dashboard Preview
+
+### 1. Executive Overview
+![Executive Summary](Executive%20Summary.png)
+
+### 2. Deposits & Transactions
+![Deposits and Transactions](Deposits%20%26%20Transactions.png)
+
+### 3. Loan Portfolio & Payments
+![Loan Portfolio Payments](Loan%20Portfolio%20Payments.png)
+
+### 4. Customers & Branches
+![Customers and Branches](Customer%20%26%20Branches.png)
+
+### 5. Interactive Tooltip
+![Dashboard Tooltip](Tooltip.png)
+
+---
+
+## 🎯 Project Objective
+
+The main objective of this project is to analyze banking operations and understand important business metrics, such as:
+
+- Customer and account distribution
+- Total account balance and transaction activity
+- Loan portfolio and loan status
+- Payment analysis
+- KYC coverage
+- Branch-wise performance
+
+---
+
+## 🛠️ Tools & Technologies
+
+| Tool | Purpose |
+|---|---|
+| Microsoft Power BI | Dashboard development and visualization |
+| Power Query | Data cleaning and transformation |
+| DAX | Measures and calculated columns |
+| Excel | Dataset handling |
+| Data Modeling | Relationships between tables |
+
+---
+
+## 📁 Dataset Overview
+
+The project contains **7 related tables**:
+
+1. Customers
+2. Accounts
+3. Branches
+4. Loans
+5. Payments
+6. Transactions
+7. KYC
+
+These tables are connected to analyze banking activities from different perspectives.
+
+---
+
+## ⚙️ Project Workflow
+
+**1. Data Cleaning**
+- Imported multiple datasets into Power BI.
+- Removed unnecessary errors and handled missing values.
+- Checked and prepared data for analysis using Power Query.
+
+**2. Data Modeling**
+- Created relationships between the seven tables.
+- Connected customer, account, branch, loan, payment, transaction, and KYC information.
+
+**3. DAX Calculations**
+- Created calculated columns and measures.
+- Developed KPIs using aggregation and filter functions.
+- Used measures to analyze loan status, account balances, payments, and transactions.
+
+**4. Dashboard Development**
+- Designed interactive dashboard pages.
+- Added KPI cards, charts, slicers, and tooltips.
+- Used visualizations to compare banking performance.
+
+---
+
+## 📈 Key Business Insights
+
+Based on the current dashboard:
+
+| Metric | Value |
+|---|---:|
+| Total Customers | 1,000 |
+| Total Account Balance | ₹25.60 Million |
+| Total Loan Portfolio | ₹130 Million |
+| Savings Account Balance Share | 63.86% |
+| Home Loan Portfolio Share | 36.56% |
+| Active Loans | 49.2% |
+| Top Branch Balance | Approx. ₹2.86 Million |
+
+These insights help understand customer accounts, loan distribution, and branch performance.
+
+---
+
+## 📌 Dashboard Pages
+
+- **Executive Overview:** Overall banking performance and key KPIs.
+- **Deposits & Transactions:** Account balances and transaction analysis.
+- **Loan Portfolio & Payments:** Loan amounts, loan types, interest rates, and loan status.
+- **Payment & KYC Analysis:** Payment trends and KYC-related metrics.
+- **Customers & Branches:** Customer information and branch performance.
+
+---
+
+## 💡 Skills Demonstrated
+
+- Data Cleaning & Transformation
+- Data Modeling
+- DAX Measures & Calculated Columns
+- KPI Development
+- Data Analysis
 - Data Visualization
+- Dashboard Design
+- Business Insights
 
-## Dataset
-The project uses 7 tables:
-- Customers
-- Accounts
-- Branches
-- Loans
-- Payments
-- Transactions
-- KYC
+---
 
-## Key Features
-- Data cleaning and transformation using Power Query.
-- Created relationships between multiple tables.
-- Developed calculated columns and DAX measures.
-- Built interactive KPI cards, charts, and slicers.
-- Analyzed customer, account, loan, payment, and branch performance.
+## 📂 Project File
 
-## Dashboard Pages
-1. **Executive Overview** – Overall banking performance and key KPIs.
-2. **Deposits & Transactions** – Account balances, deposits, withdrawals, and transaction analysis.
-3. **Loan Portfolio Payments** – Loan amounts, loan types, interest rates, and loan status.
-4. **Payment & KYC Analysis** – Payment and KYC-related analysis.
-5. **Customers & Branches** – Customer KYC status and branch performance.
+**Power BI File:** `Banking_Project.pbix`
 
-## Key Insights
-- Total customers: 1,000.
-- Total account balance: ₹25.60 Million.
-- Total loan portfolio: ₹130 Million.
-- Savings accounts contributed 63.86% of total account balances.
-- Home loans contributed 36.56% of the total loan portfolio.
-- Active loans accounted for 49.2% of total loans.
-- The top-performing branch had approximately ₹2.86 Million in account balances.
+Download the `.pbix` file from this repository and open it using Power BI Desktop to explore the complete interactive dashboard.
+
+---
+
+## 👩‍💻 About This Project
+
+This project helped me improve my practical understanding of Power BI, data analysis, data modeling, and DAX.
+
+I built this dashboard as a hands-on project to apply my analytical skills and understand how data can support business decision-making.
+
+**Thank you for visiting my project!** ⭐
 
 ## Skills Demonstrated
 Power BI, Power Query, DAX, Data Cleaning, Data Modelling, Data Analysis, KPI Development, and Dashboard Design.
